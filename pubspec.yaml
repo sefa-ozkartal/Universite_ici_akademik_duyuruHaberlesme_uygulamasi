@@ -1,0 +1,44 @@
+name: akademik_duyuru_app
+description: "Akademik Duyuru Uygulamasi"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # İkonlar
+  cupertino_icons: ^1.0.2
+  
+  # Firebase (Veritabanı, Giriş, Depolama)
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+  firebase_storage:
+  firebase_messaging:
+
+  # Dosya ve Resim Seçme
+  image_picker:
+  file_picker:
+  path_provider:
+  open_filex:
+
+  # Karekod (QR)
+  qr_flutter:
+  mobile_scanner:
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Resim Yolu
+  # Buradaki boşluklar çok önemlidir!
+  assets:
+    - assets/images/
